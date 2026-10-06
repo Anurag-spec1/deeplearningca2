@@ -14,6 +14,11 @@ All output files will be saved in:
 outputs_fruit_cnn/
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import random
@@ -50,10 +55,8 @@ SEED = 42
 IMG_HEIGHT = 100
 IMG_WIDTH = 100
 
-# Use 8 if you get memory errors on your laptop.
 BATCH_SIZE = 16
 
-# Main CNN training epochs
 MAIN_MODEL_EPOCHS = 15
 
 # Epoch count for each experiment
